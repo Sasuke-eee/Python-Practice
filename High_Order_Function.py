@@ -62,13 +62,13 @@ def list_sum(x):
 
 
 List=[1,2,3,4,5]
-# print(list_sum(List))
+print(list_sum(List))
 
 numbers_str = ['1', '2', '3', '4', '5']  # iterable
 numbers_int = map(float, numbers_str) # Map takes a function and iterable as input
-print(list(numbers_int))    # [1, 2, 3, 4, 5]
+# print(list(numbers_int))    # [1, 2, 3, 4, 5]
 x=map(list_sum,List)
-print(list(x))
+# print(list(x))
 
 
 def square(x):
@@ -87,7 +87,7 @@ a=map(square,L1)
 b=filter(check_sq,L2)
 c=reduce(sum,L1)
 
-print(list(a))
-print(list(b))
-print(c)
+# print(list(a))
+# print(list(b))
+# print(c)
 
